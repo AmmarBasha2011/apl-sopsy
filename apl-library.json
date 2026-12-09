@@ -1,20 +1,20 @@
 {
-  "name": "sopsy",
-  "package": "sopsy",
-  "version": "1.0.0",
-  "title": "مكتبة sopsy — مكتبة sopsy للغة APL للغة APL",
-  "description": "مكتبة sopsy للغة APL. كلمات عربية للغة APL تلف حزمة sopsy.",
-  "entry": "sopsy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sopsy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sopsy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sopsy"
+ "name": "sopsy",
+ "package": "sopsy",
+ "version": "1.0.0",
+ "title": "مكتبة sopsy للغة APL",
+ "description": "مكتبة sopsy للغة APL. كلمات عربية للغة APL تلف حزمة sopsy.",
+ "entry": "sopsy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sopsy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sopsy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sopsy"
 }
