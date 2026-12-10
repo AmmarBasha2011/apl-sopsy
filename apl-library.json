@@ -3,7 +3,7 @@
  "package": "sopsy",
  "version": "1.0.0",
  "title": "مكتبة sopsy للغة APL",
- "description": "مكتبة sopsy للغة APL. كلمات عربية للغة APL تلف حزمة sopsy.",
+ "description": "غلاف للتعامل مع الملفات المشفّرة بأسماء عربية: القراءة والدوران.",
  "entry": "sopsy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
